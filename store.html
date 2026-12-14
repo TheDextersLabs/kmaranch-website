@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- PRE-LAUNCH: this line keeps search engines out. Delete it on launch day (doc 10, step 9). -->
+<meta name="robots" content="noindex, nofollow">
+<title>Farm Store | KMA Ranch</title>
+<meta name="description" content="Farm eggs, raw honey, goat milk soap, mushrooms, muscadine jelly, dry rubs and pork shares. Reserve online, pick up at the farm.">
+<meta property="og:title" content="Farm Store | KMA Ranch">
+<meta property="og:description" content="Farm eggs, raw honey, goat milk soap, mushrooms, muscadine jelly, dry rubs and pork shares. Reserve online, pick up at the farm.">
+<meta property="og:image" content="https://kmaranch.com/images/social-share.jpg">
+<meta name="theme-color" content="#8B2E1F">
+<link rel="icon" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Oswald:wght@500&family=Rye&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Zilla+Slab:wght@600;700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="index.html" aria-label="KMA Ranch home">
+      <span class="brand__mark" aria-hidden="true">KMA</span>
+      <span class="brand__name">KMA RANCH</span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="nav" aria-label="Main">
+      <a href="story.html">Our Story</a>
+      <a href="goats.html">Goats</a>
+      <a href="bees.html">Bees</a>
+      <a href="store.html">Farm Store</a>
+      <a href="shares.html">Shares &amp; Processing</a>
+      <a href="visit.html">Visit</a>
+      <a class="btn btn--red btn--sm" href="index.html#today">Ready this week</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="banner" data-img="images/banner-store.jpg">
+  <!-- image/ A small wooden farm stand under a tin roof at the edge of a gravel drive, shelves lined with honey jars, egg cartons, wrapped soap bars and small jelly jars, a blank hand-painted chalkboard sign, a red barn soft in the background. Warm late afternoon light, inviting, realistic. /image -->
+<div class="ph__info"><span class="ph__tag">Photo 1920 x 560: banner-store.jpg</span><span class="ph__prompt">A small wooden farm stand under a tin roof at the edge of a gravel drive, shelves lined with honey jars, egg cartons, wrapped soap bars and small jelly jars, a blank hand-painted chalkboard sign, a red barn soft in the background. Warm late afternoon light, inviting, realistic.</span></div>
+  <div class="wrap"><div class="banner__content">
+    <h1>The Farm Store</h1>
+    <p class="banner__sub">Small batches, picked up at the farm gate.</p>
+  </div></div>
+</section>
+
+<section class="section section--hay" style="padding:56px 0">
+  <div class="wrap steps">
+    <div class="step"><div class="step__num">1</div><h3>Reserve</h3><p>Tap Reserve on anything marked Available and tell us your pickup day.</p></div>
+    <div class="step"><div class="step__num">2</div><h3>We confirm</h3><p>We text or email within a day to confirm your order is set aside.</p></div>
+    <div class="step"><div class="step__num">3</div><h3>Pick up and pay</h3><p>Pay at pickup by cash, card or [app].</p></div>
+  </div>
+</section>
+
+<!-- Products are listed in js/data.js (KMA.products). Edit them there. -->
+<section class="section" id="store">
+  <div class="wrap">
+    <div class="pills" role="tablist" aria-label="Storefronts">
+      <button class="pill" role="tab" data-store-tab="creamery">Creamery &amp; Coop</button>
+      <button class="pill" role="tab" data-store-tab="apothecary">Hive &amp; Goat Milk Apothecary</button>
+      <button class="pill" role="tab" data-store-tab="smokehouse">Smokehouse &amp; Butcher</button>
+      <button class="pill" role="tab" data-store-tab="garden">Garden, Vineyard &amp; Mushrooms</button>
+    </div>
+    <p class="lead" data-store-intro="creamery">Eggs from 100 free-ranging hens and small-batch dairy from our goats and cow.</p>
+    <p class="lead hidden" data-store-intro="apothecary">Honey, wax and goat milk turned into things you use every day.</p>
+    <p class="lead hidden" data-store-intro="smokehouse">Shares of our own hogs and goats, seasonal deer processing, and the rubs we season them with.</p>
+    <p class="lead hidden" data-store-intro="garden">Mushrooms year round, muscadines in season, and spices and starts from our field.</p>
+    <div class="pills pills--green" aria-label="Filter by status" style="margin:24px 0">
+      <button class="pill" type="button" data-status-filter="all" aria-pressed="true">All</button>
+      <button class="pill" type="button" data-status-filter="now" aria-pressed="false">Available now</button>
+      <button class="pill" type="button" data-status-filter="limited" aria-pressed="false">Pre-order</button>
+      <button class="pill" type="button" data-status-filter="soon" aria-pressed="false">Coming soon</button>
+    </div>
+    <div class="grid grid--3" data-products aria-live="polite"></div>
+
+    <div class="callout">
+      <span class="label">How our products are sold</span>
+      <p>We label everything plainly so you know exactly what you're buying and under which rules it's made. Raw milk is sold for animal use only. Pantry items are made in our home kitchen under Georgia's cottage food license. Meat shares are processed for you as the animal's owner. Honey is our own, straight from the hive. <a href="visit.html#labels">What our labels mean</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="signup" aria-label="Batch drop alerts">
+  <div class="wrap signup__inner">
+    <h2>Get first pick when a batch drops.</h2>
+    <form data-form action="https://formspree.io/f/YOUR_FORM_ID" method="post">
+      <input id="signup-store" name="contact" type="text" placeholder="Email or mobile number" aria-label="Email or mobile number" required>
+      <button class="btn btn--red" type="submit">Text or email me</button>
+      <p class="form__done" tabindex="-1">You're on the list. We'll be in touch when the next batch is ready.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>KMA Ranch</h4>
+        <p>[County], Georgia<br>Farm pickup by appointment<br><a href="mailto:info@kmaranch.com">info@kmaranch.com</a></p>
+        <p class="note">We grow what we eat, and we share what's left.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="story.html">Our Story</a></li>
+          <li><a href="goats.html">The Goats</a></li>
+          <li><a href="bees.html">The Bees</a></li>
+          <li><a href="store.html">Farm Store</a></li>
+          <li><a href="shares.html">Shares</a></li>
+          <li><a href="crew.html">Meet the Crew</a></li>
+          <li><a href="journal.html">Field Journal</a></li>
+          <li><a href="visit.html">Visit &amp; FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Batch drop alerts</h4>
+        <p>Honey pulls, share openings, goats for sale and small batches, straight to your phone or inbox.</p>
+        <a class="btn btn--red btn--sm" href="journal.html#alerts">Sign up</a>
+      </div>
+    </div>
+    <div class="footer__legal">
+      <span>&copy; <span data-year></span> KMA Ranch</span>
+      <span>Prices and availability change with the seasons.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- PRE-LAUNCH: preview helper. Delete this block on launch day (doc 10, step 9). -->
+<div class="preview-bar" role="region" aria-label="Preview tools">
+  <span>Preview</span>
+  <button type="button" data-toggle-prompts>Show image prompts</button>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

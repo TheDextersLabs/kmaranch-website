@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- PRE-LAUNCH: this line keeps search engines out. Delete it on launch day (doc 10, step 9). -->
+<meta name="robots" content="noindex, nofollow">
+<title>KMA Ranch | Goats, Bees and a Self-Sustaining Georgia Homestead</title>
+<meta name="description" content="Farm eggs, raw honey, goat milk soap and pork shares from a closed-loop Georgia homestead. See what&#x27;s ready this week and reserve for farm pickup.">
+<meta property="og:title" content="KMA Ranch | Goats, Bees and a Self-Sustaining Georgia Homestead">
+<meta property="og:description" content="Farm eggs, raw honey, goat milk soap and pork shares from a closed-loop Georgia homestead. See what&#x27;s ready this week and reserve for farm pickup.">
+<meta property="og:image" content="https://kmaranch.com/images/social-share.jpg">
+<meta name="theme-color" content="#8B2E1F">
+<link rel="icon" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Oswald:wght@500&family=Rye&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Zilla+Slab:wght@600;700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="index.html" aria-label="KMA Ranch home">
+      <span class="brand__mark" aria-hidden="true">KMA</span>
+      <span class="brand__name">KMA RANCH</span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="nav" aria-label="Main">
+      <a href="story.html">Our Story</a>
+      <a href="goats.html">Goats</a>
+      <a href="bees.html">Bees</a>
+      <a href="store.html">Farm Store</a>
+      <a href="shares.html">Shares &amp; Processing</a>
+      <a href="visit.html">Visit</a>
+      <a class="btn btn--red btn--sm" href="index.html#today">Ready this week</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ===== Block 1: Hero banner (doc 01) ===== -->
+<section class="hero" data-img="images/home-hero.jpg">
+  <!-- image/ A wide, low-angle photograph of a Georgia homestead pasture at golden hour. In the foreground a large white Great Pyrenees lies alert in tall grass, watching over a mixed herd of dairy goats: floppy-eared Nubians, small Nigerian Dwarfs and short-eared LaManchas. A weathered wooden fence runs across; behind it are three white beehives at the edge of a tree line and a row of muscadine vines on a wire trellis. Warm orange sunlight from the left, long shadows, light haze. Lower left third darker and uncluttered for text. Realistic photography, no people, no text. /image -->
+<div class="ph__info"><span class="ph__tag">Photo 1920 x 800: home-hero.jpg</span><span class="ph__prompt">A wide, low-angle photograph of a Georgia homestead pasture at golden hour. In the foreground a large white Great Pyrenees lies alert in tall grass, watching over a mixed herd of dairy goats: floppy-eared Nubians, small Nigerian Dwarfs and short-eared LaManchas. A weathered wooden fence runs across; behind it are three white beehives at the edge of a tree line and a row of muscadine vines on a wire trellis. Warm orange sunlight from the left, long shadows, light haze. Lower left third darker and uncluttered for text. Realistic photography, no people, no text.</span></div>
+  <div class="wrap">
+    <div class="hero__content">
+      <span class="hero__eyebrow">A working homestead in [County], Georgia</span>
+      <h1>Real land. Real work. Nothing brought in.</h1>
+      <p class="hero__sub">We raise goats, bees, hogs, hens and a dairy cow, and we grow our own feed, spices and mushrooms. What we don't eat, we share with you.</p>
+      <div class="hero__actions">
+        <a class="btn btn--red" href="#today">See what's ready this week</a>
+        <a class="btn btn--ghost" href="shares.html">Reserve a share</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Block 2: On the Ranch Today (edit the items in js/data.js) ===== -->
+<section class="section" id="today">
+  <div class="wrap">
+    <div class="section__head center">
+      <h2 style="color:var(--pasture)">On the Ranch Today</h2>
+      <p class="note" data-updated>Updated [day, date] by [name]</p>
+    </div>
+    <div class="board" data-board>
+      <div class="board__col board__col--now"><h3 class="board__title">Available now</h3><ul data-board-list="now"></ul></div>
+      <div class="board__col board__col--limited"><h3 class="board__title">Limited batch / pre-order</h3><ul data-board-list="limited"></ul></div>
+      <div class="board__col board__col--soon"><h3 class="board__title">Seasonal / coming soon</h3><ul data-board-list="soon"></ul></div>
+    </div>
+    <p class="small center" style="margin-top:20px">Items move fast in small batches. <a href="journal.html#alerts">Join the batch drop list</a> to hear first.</p>
+  </div>
+</section>
+
+<!-- ===== Block 3: The Closed Loop strip (station text in js/data.js) ===== -->
+<section class="section section--hay">
+  <div class="wrap loop loop--compact" data-loop="short">
+    <div>
+      <span class="eyebrow">How the farm works</span>
+      <h2>Everything here feeds something else</h2>
+      <p>Our bees pollinate the vines, trees and garden. The garden and the goats give us herbs, milk and wax for soaps and seasonings. Whey and garden scraps feed the hogs and hens. Their bedding becomes compost for the soil and the mushroom beds, and the cycle starts again.</p>
+      <div class="loop__controls">
+        <a class="btn btn--red" href="story.html#loop">See the whole loop</a>
+        <button class="btn btn--outline" type="button" data-loop-play>Pause</button>
+      </div>
+    </div>
+    <div>
+      <div class="loop__ring"></div>
+      <p class="loop__caption" data-loop-caption aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Block 4: The Four Storefronts ===== -->
+<section class="section">
+  <div class="wrap">
+    <div class="section__head center"><h2>Shop the farm</h2></div>
+    <div class="grid grid--2">
+      <a class="card card--link" href="store.html#creamery">
+        <figure class="ph " data-img="images/store-creamery.jpg"><figcaption class="ph__info"><span class="ph__tag">Photo 800 x 600: store-creamery.jpg</span><span class="ph__prompt">Overhead photo of a rustic wooden table with a wire basket of brown, cream and pale green farm eggs, a glass bottle of fresh milk with a visible cream line at the top, and a small linen towel. Soft window light from the right, shallow depth of field, warm natural tones, no text.</span></figcaption></figure>
+        <div class="card__body"><h3>The Creamery &amp; Coop</h3><p>Farm eggs, goat milk and small-batch dairy.</p><span class="text-link" style="margin-top:8px">Browse</span></div>
+      </a>
+      <a class="card card--link" href="store.html#apothecary">
+        <figure class="ph " data-img="images/store-apothecary.jpg"><figcaption class="ph__info"><span class="ph__tag">Photo 800 x 600: store-apothecary.jpg</span><span class="ph__prompt">Close-up of a jar of golden raw honey with a wooden dipper, a square of capped honeycomb on parchment, and three bars of creamy goat milk soap tied with twine, on a weathered barnwood surface. Warm afternoon light, honey glowing, realistic product photography.</span></figcaption></figure>
+        <div class="card__body"><h3>The Hive &amp; Goat Milk Apothecary</h3><p>Raw honey, comb honey, soaps, salves and candles.</p><span class="text-link" style="margin-top:8px">Browse</span></div>
+      </a>
+      <a class="card card--link" href="store.html#smokehouse">
+        <figure class="ph " data-img="images/store-smokehouse.jpg"><figcaption class="ph__info"><span class="ph__tag">Photo 800 x 600: store-smokehouse.jpg</span><span class="ph__prompt">A butcher-paper wrapped package tied with string beside a small bowl of coarse red pepper and herb dry rub, a cast iron skillet and a sprig of fresh rosemary on a dark wooden board. Moody side lighting, rustic kitchen feel, no raw meat visible.</span></figcaption></figure>
+        <div class="card__body"><h3>The Smokehouse &amp; Butcher</h3><p>Pork and goat shares, venison processing and our own rubs.</p><span class="text-link" style="margin-top:8px">Browse</span></div>
+      </a>
+      <a class="card card--link" href="store.html#garden">
+        <figure class="ph " data-img="images/store-garden.jpg"><figcaption class="ph__info"><span class="ph__tag">Photo 800 x 600: store-garden.jpg</span><span class="ph__prompt">A harvest crate holding clusters of pale gray oyster mushrooms, a bunch of dark purple muscadine grapes, small jars of deep red muscadine jelly and bundles of dried herbs, on a potting bench with green garden blur behind. Bright overcast light, realistic.</span></figcaption></figure>
+        <div class="card__body"><h3>The Garden, Vineyard &amp; Mushroom House</h3><p>Mushrooms, muscadines, jellies, spices and spring starts.</p><span class="text-link" style="margin-top:8px">Browse</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Block 5: Goats and Bees feature pair ===== -->
+<section class="section section--hay">
+  <div class="wrap split">
+    <div class="split__media">
+      <figure class="ph ph--wide" data-img="images/feature-goats.jpg"><figcaption class="ph__info"><span class="ph__tag">Photo 1200 x 800: feature-goats.jpg</span><span class="ph__prompt">Three dairy goats standing side by side on a hay bale against a red barn wall: a long-eared brown and white Nubian, a tiny spotted Nigerian Dwarf and a tan LaMancha with very short ears, all looking toward the camera. Soft morning light, shallow depth of field, realistic, cheerful.</span></figcaption></figure>
+    </div>
+    <div>
+      <span class="eyebrow">Our specialty</span>
+      <h2 style="font-weight:700;font-size:clamp(28px,3.6vw,36px)">Three breeds, one herd</h2>
+      <p>About twenty Nigerian Dwarf, Nubian and LaMancha goats are the heart of KMA Ranch. They give us rich milk for soap and cheese, kids for new homes, and they clear brush better than any machine.</p>
+      <a class="btn btn--red" href="goats.html">Meet the goats</a>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap split split--reverse">
+    <div class="split__media">
+      <figure class="ph ph--wide" data-img="images/feature-bees.jpg"><figcaption class="ph__info"><span class="ph__tag">Photo 1200 x 800: feature-bees.jpg</span><span class="ph__prompt">Close-up of honeybees landing on white muscadine grape blossoms, with a soft-focus row of three white wooden beehives at the edge of a pasture behind. Bright morning light, fine detail on wings and pollen, realistic macro photography.</span></figcaption></figure>
+    </div>
+    <div>
+      <span class="eyebrow" style="color:#a87a1f">Pollinator stewards</span>
+      <h2 style="font-weight:700;font-size:clamp(28px,3.6vw,36px)">Bees first, honey second</h2>
+      <p>Our hives work every bloom on the farm, from muscadine flowers to clover. We take only the surplus, so the colonies stay strong through winter.</p>
+      <a class="btn btn--red" href="bees.html">Visit the hives</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Block 6: Meet the Crew teaser ===== -->
+<section class="section section--hay">
+  <div class="wrap">
+    <div class="section__head section__head--split">
+      <h2>The crew that runs the place</h2>
+      <a class="text-link" href="crew.html">Meet everyone</a>
+    </div>
+    <div class="grid grid--4 center">
+      <div><figure class="ph ph--round" data-img="images/crew-pyrenees.jpg"><figcaption class="ph__info"><span class="ph__tag">Photo 800 x 800: crew-pyrenees.jpg</span><span class="ph__prompt">A large fluffy white Great Pyrenees lying on a hay bale in a goat pen at dusk, a goat kid curled against its side.</span></figcaption></figure><h3 style="margin-top:14px">[Pyrenees names]</h3><span class="label" style="color:var(--clay)">The Night Shift</span></div>
+      <div><figure class="ph ph--round" data-img="images/crew-malinois.jpg"><figcaption class="ph__info"><span class="ph__tag">Photo 800 x 800: crew-malinois.jpg</span><span class="ph__prompt">A tan and black Belgian Malinois mix running along a wooden fence line, ears up, morning light.</span></figcaption></figure><h3 style="margin-top:14px">[Malinois name]</h3><span class="label" style="color:var(--clay)">Perimeter Patrol</span></div>
+      <div><figure class="ph ph--round" data-img="images/crew-chihuahuas.jpg"><figcaption class="ph__info"><span class="ph__tag">Photo 800 x 800: crew-chihuahuas.jpg</span><span class="ph__prompt">Two small Chihuahuas wrapped in a knitted blanket on a porch rocking chair, looking unimpressed.</span></figcaption></figure><h3 style="margin-top:14px">[Chihuahua names]</h3><span class="label" style="color:var(--clay)">Upper Management</span></div>
+      <div><figure class="ph ph--round" data-img="images/crew-cow.jpg"><figcaption class="ph__info"><span class="ph__tag">Photo 800 x 800: crew-cow.jpg</span><span class="ph__prompt">A gentle dairy cow with large dark eyes looking over a wooden gate, pasture behind.</span></figcaption></figure><h3 style="margin-top:14px">[Cow name]</h3><span class="label" style="color:var(--clay)">Head of Dairy</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Block 7: From the Field Journal ===== -->
+<section class="section">
+  <div class="wrap">
+    <div class="section__head section__head--split">
+      <h2>Learning as we grow</h2>
+      <a class="text-link" href="journal.html">All journal posts</a>
+    </div>
+    <div class="grid grid--3">
+      <a class="card card--link" href="journal.html">
+        <figure class="ph " data-img="images/journal-shiitake.jpg"><figcaption class="ph__info"><span class="ph__tag">Photo 800 x 600: journal-shiitake.jpg</span><span class="ph__prompt">Gloved hands tapping shiitake plug spawn dowels into drilled holes in an oak log with a rubber mallet, a pot of melted beeswax beside it.</span></figcaption></figure>
+        <div class="card__body"><span class="label" style="color:var(--clay)">[Date] &middot; Mushrooms</span><h3 style="color:var(--charcoal);font-size:22px">Drilling our first shiitake logs</h3><p>Oak logs, plug spawn, and wax from our own hives to seal every hole.</p></div>
+      </a>
+      <a class="card card--link" href="journal.html">
+        <figure class="ph " data-img="images/journal-hive-winter.jpg"><figcaption class="ph__info"><span class="ph__tag">Photo 800 x 600: journal-hive-winter.jpg</span><span class="ph__prompt">A beekeeper kneeling beside a white beehive on a frosty winter morning, tilting the hive to feel its weight, breath visible.</span></figcaption></figure>
+        <div class="card__body"><span class="label" style="color:var(--clay)">[Date] &middot; Bees</span><h3 style="color:var(--charcoal);font-size:22px">What a December hive check looks like</h3><p>In winter we barely open the hive. Here's what we check instead.</p></div>
+      </a>
+      <a class="card card--link" href="journal.html">
+        <figure class="ph " data-img="images/journal-whey.jpg"><figcaption class="ph__info"><span class="ph__tag">Photo 800 x 600: journal-whey.jpg</span><span class="ph__prompt">A bucket of pale whey poured into a wooden trough as three pigs crowd around eagerly.</span></figcaption></figure>
+        <div class="card__body"><span class="label" style="color:var(--clay)">[Date] &middot; Kitchen</span><h3 style="color:var(--charcoal);font-size:22px">Why our hogs get the whey</h3><p>Every batch of butter leaves whey behind. Here's where it goes.</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="signup" aria-label="Batch drop alerts">
+  <div class="wrap signup__inner">
+    <h2>Get first pick when a batch drops.</h2>
+    <form data-form action="https://formspree.io/f/YOUR_FORM_ID" method="post">
+      <input id="signup-index" name="contact" type="text" placeholder="Email or mobile number" aria-label="Email or mobile number" required>
+      <button class="btn btn--red" type="submit">Text or email me</button>
+      <p class="form__done" tabindex="-1">You're on the list. We'll be in touch when the next batch is ready.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div>
+        <h4>KMA Ranch</h4>
+        <p>[County], Georgia<br>Farm pickup by appointment<br><a href="mailto:info@kmaranch.com">info@kmaranch.com</a></p>
+        <p class="note">We grow what we eat, and we share what's left.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="story.html">Our Story</a></li>
+          <li><a href="goats.html">The Goats</a></li>
+          <li><a href="bees.html">The Bees</a></li>
+          <li><a href="store.html">Farm Store</a></li>
+          <li><a href="shares.html">Shares</a></li>
+          <li><a href="crew.html">Meet the Crew</a></li>
+          <li><a href="journal.html">Field Journal</a></li>
+          <li><a href="visit.html">Visit &amp; FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Batch drop alerts</h4>
+        <p>Honey pulls, share openings, goats for sale and small batches, straight to your phone or inbox.</p>
+        <a class="btn btn--red btn--sm" href="journal.html#alerts">Sign up</a>
+      </div>
+    </div>
+    <div class="footer__legal">
+      <span>&copy; <span data-year></span> KMA Ranch</span>
+      <span>Prices and availability change with the seasons.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- PRE-LAUNCH: preview helper. Delete this block on launch day (doc 10, step 9). -->
+<div class="preview-bar" role="region" aria-label="Preview tools">
+  <span>Preview</span>
+  <button type="button" data-toggle-prompts>Show image prompts</button>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/loop.js"></script>
+</body>
+</html>

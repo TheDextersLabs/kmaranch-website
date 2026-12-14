@@ -1,0 +1,7 @@
+# PRE-LAUNCH: blocks search engines while the site is being built.
+# On launch day, replace everything in this file with:
+#   User-agent: *
+#   Allow: /
+#   Sitemap: https://kmaranch.com/sitemap.xml
+User-agent: *
+Disallow: /
